@@ -1,0 +1,24 @@
+name: NtorqKast
+options:
+  bundleIdPrefix: com.suraj
+targets:
+  NtorqKast:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - NtorqKast
+    info:
+      path: NtorqKast/Info.plist
+      properties:
+        CFBundleDisplayName: NtorqKast
+        NSBluetoothAlwaysUsageDescription: Scooter ka Bluetooth dhundhne ke liye
+        NSLocationWhenInUseUsageDescription: Ride ki GPS speed ke liye
+        UILaunchScreen: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.suraj.ntorqkast
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGNING_ALLOWED: "NO"
